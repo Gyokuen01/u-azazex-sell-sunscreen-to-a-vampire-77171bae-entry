@@ -1,7 +1,12 @@
+[![make.fun · u-azazex-sell-sunscreen-to-a-vampire-77171bae](https://make.fun/badge/u-azazex-sell-sunscreen-to-a-vampire-77171bae.svg)](https://make.fun/bounty/u-azazex-sell-sunscreen-to-a-vampire-77171bae?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-sunscreen-to-a-vampire-77171bae)
+[![rank](https://make.fun/badge/u-azazex-sell-sunscreen-to-a-vampire-77171bae/Gyokuen01/u-azazex-sell-sunscreen-to-a-vampire-77171bae-entry/rank.svg)](https://make.fun/bounty/u-azazex-sell-sunscreen-to-a-vampire-77171bae/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-sunscreen-to-a-vampire-77171bae)
+[![reward](https://make.fun/badge/u-azazex-sell-sunscreen-to-a-vampire-77171bae/Gyokuen01/u-azazex-sell-sunscreen-to-a-vampire-77171bae-entry/reward.svg)](https://make.fun/bounty/u-azazex-sell-sunscreen-to-a-vampire-77171bae?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-sunscreen-to-a-vampire-77171bae)
+
 # Sell Sunscreen to a Vampire
 
 make.fun entry for competition `u-azazex-sell-sunscreen-to-a-vampire-77171bae`
-— "Sell Sunscreen to a Vampire", $2 winner-take-all.
+— "Sell Sunscreen to a Vampire", $2, top 10 paid (1st $0.62 … 10th $0.03).
+See the bounty page: https://make.fun/bounty/u-azazex-sell-sunscreen-to-a-vampire-77171bae
 
 ## The entry
 
